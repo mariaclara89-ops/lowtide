@@ -4,6 +4,25 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Low Tide — Presencia sin exigencia</title>
+  <meta name="description" content="Sesiones grupales y talleres de breathwork, meditación y movimiento suave, para bajar el ritmo y reconectar con vos, a tu propio ritmo." />
+  <link rel="canonical" href="https://low-tide.eu/es/" />
+  <link rel="alternate" hreflang="en" href="https://low-tide.eu/" />
+  <link rel="alternate" hreflang="es" href="https://low-tide.eu/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://low-tide.eu/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Low Tide" />
+  <meta property="og:title" content="Low Tide — Presencia sin exigencia" />
+  <meta property="og:description" content="Sesiones grupales y talleres de breathwork, meditación y movimiento suave, para bajar el ritmo y reconectar con vos, a tu propio ritmo." />
+  <meta property="og:url" content="https://low-tide.eu/es/" />
+  <meta property="og:image" content="https://low-tide.eu/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#F4EDE4" />
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -591,13 +610,113 @@
     /* ── SCROLL ANIMATIONS ── */
     .fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.75s ease, transform 0.75s ease; }
     .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── PHASE 1: ACCESSIBILITY & TECHNICAL LAYER ──
+       Shared by EN and ES. Contrast-safe text tokens, focus, motion,
+       targets and responsive fixes. Phase 3 will fold this into one
+       shared stylesheet. */
+    :root {
+      --terra-deep: #9E5236;   /* button ground: 5.4:1 with warm white */
+      --terra-ink:  #8F4A30;   /* terracotta text on light grounds: ≥4.9:1 */
+      --seafoam-ink:#3B6055;   /* seafoam text on light grounds: ≥4.5:1, incl. over hero circles */
+      --sand-text:  rgba(244, 237, 228, 0.78); /* secondary text on deep teal */
+    }
+
+    ::selection { background: var(--mist); color: var(--deep); }
+
+    :focus-visible { outline: 2px solid var(--deep); outline-offset: 3px; border-radius: 2px; }
+    .experience :focus-visible, footer :focus-visible { outline-color: var(--sand); }
+
+    .skip-link {
+      position: absolute; left: 1rem; top: -4rem; z-index: 200;
+      background: var(--deep); color: var(--sand);
+      padding: 0.8rem 1.2rem; border-radius: 0.4rem; text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* Smooth scrolling only when motion is welcome */
+    html { scroll-behavior: auto; }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+    /* Content is visible by default; it only starts hidden once JS is confirmed */
+    .fade-up { opacity: 1; transform: none; }
+    .js .fade-up { opacity: 0; transform: translateY(24px); }
+    .js .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js .fade-up, .js .fade-up.visible { opacity: 1; transform: none; transition: none; }
+      .btn-primary:hover, .btn-secondary:hover, .btn-white:hover,
+      .nav-cta:hover, .session-card:hover { transform: none; }
+    }
+
+    /* Buttons */
+    .btn-primary, .nav-cta { background: var(--terra-deep); }
+    .btn-primary:hover, .nav-cta:hover { background: var(--terra-ink); }
+    .btn-secondary { color: var(--seafoam-ink); border-color: var(--seafoam-ink); }
+    .btn-secondary:hover { background: var(--seafoam-ink); color: var(--white); }
+
+    /* Text colours on light grounds */
+    .hero-eyebrow, .about-sub { color: var(--seafoam-ink); }
+    .hero-tagline, .section-label, .mobile-menu-cta { color: var(--terra-ink); }
+    .mobile-menu-cta { color: var(--terra-ink) !important; }
+    .nav-links a:hover, .mobile-menu a:hover { color: var(--terra-ink); }
+    .section-heading em, .resonates-card-text em { color: var(--seafoam-ink); }
+    .experience .section-heading em { color: var(--seafoam); } /* large text on deep teal: 4.4:1 */
+    .section-label { font-size: 0.75rem; }
+    .about-credentials { color: var(--deep-soft); }
+    .lang-toggle a { color: rgba(42, 58, 59, 0.75); }
+    .lang-toggle { font-size: 0.75rem; }
+    .lang-toggle span { color: rgba(42, 58, 59, 0.75); }
+
+    /* Deep-teal bands */
+    .experience .section-label { color: var(--terra-soft); }
+    .experience-card-sub { color: var(--sand-text); }
+    .experience-session-note { color: var(--sand-text); font-size: 0.8rem; }
+    .experience-stanza span { color: rgba(244, 237, 228, 0.8); }
+    .footer-tagline { color: var(--sand-text); }
+    .footer-links a { color: var(--sand-text); }
+    .footer-links a:hover { color: var(--terra-soft); }
+    .footer-copy { color: rgba(244, 237, 228, 0.7); font-size: 0.75rem; }
+
+    /* Waitlist band: lighter water, deep text, the one terracotta action */
+    .join { background: linear-gradient(150deg, var(--mist) 0%, var(--sky) 100%); }
+    .join .section-heading { color: var(--deep); }
+    .join .section-label, .join .section-body, .join-note { color: var(--deep); }
+    .btn-white { background: var(--terra-deep); color: var(--white); }
+    .btn-white:hover { background: var(--terra-ink); opacity: 1; }
+
+    /* Touch targets */
+    .lang-toggle a, .lang-toggle .active { display: inline-flex; align-items: center; justify-content: center; min-width: 2rem; min-height: 2.75rem; }
+    .lang-toggle .active { color: var(--deep); }
+    .nav-burger { width: 2.75rem; height: 2.75rem; align-items: center; padding: 0; }
+    .footer-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+    .nav-links a { display: inline-block; padding: 0.6rem 0; }
+
+    /* Wave dividers: span the full width at every size */
+    .wave-divider svg { width: 100%; }
+
+    /* Header: never wrap the wordmark or nav labels; collapse to the menu on tablets */
+    .nav-logo, .nav-links a, .nav-cta { white-space: nowrap; }
+    .nav-cta .cta-short { display: none; }
+    @media (max-width: 1024px) {
+      .nav-links { display: none; }
+      .nav-burger { display: flex; }
+    }
+    @media (max-width: 480px) {
+      .nav-cta .cta-long { display: none; }
+      .nav-cta .cta-short { display: inline; }
+      .lang-toggle { margin-right: 0; gap: 0.1rem; }
+      .nav-right { gap: 0.6rem; }
+    }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
 
   <!-- NAV -->
-  <nav>
-    <a class="nav-logo" href="#">Low Tide</a>
+  <nav aria-label="Principal">
+    <a class="nav-logo" href="./">Low Tide</a>
     <ul class="nav-links">
       <li><a href="#philosophy">Filosofía</a></li>
       <li><a href="#about">Sobre mí</a></li>
@@ -606,25 +725,27 @@
     </ul>
     <div class="nav-right">
       <div class="lang-toggle">
-        <a href="../index.html">EN</a>
-        <span>/</span>
-        <a href="#" class="active">ES</a>
+        <a href="../" hreflang="en" lang="en" aria-label="English">EN</a>
+        <span aria-hidden="true">/</span>
+        <span class="active" aria-current="true">ES</span>
       </div>
-      <a href="#join" class="nav-cta">Sumate a Low Tide</a>
-      <button class="nav-burger" aria-label="Menú" onclick="toggleMenu()">
+      <a href="#join" class="nav-cta"><span class="cta-long">Sumate a Low Tide</span><span class="cta-short">Sumate</span></a>
+      <button class="nav-burger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="mobileMenu" data-label-open="Menú" data-label-close="Cerrar menú">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 
   <!-- Mobile menu -->
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#philosophy" onclick="closeMenu()">Filosofía</a>
-    <a href="#about" onclick="closeMenu()">Sobre mí</a>
-    <a href="#sessions" onclick="closeMenu()">Sesiones</a>
-    <a href="#experience" onclick="closeMenu()">La experiencia Low Tide</a>
-    <a href="#join" onclick="closeMenu()" class="mobile-menu-cta">Sumate a Low Tide</a>
+  <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Menú">
+    <a href="#philosophy">Filosofía</a>
+    <a href="#about">Sobre mí</a>
+    <a href="#sessions">Sesiones</a>
+    <a href="#experience">La experiencia Low Tide</a>
+    <a href="#join" class="mobile-menu-cta">Sumate a Low Tide</a>
   </div>
+
+  <main id="main">
 
   <!-- HERO -->
   <section class="hero" id="top">
@@ -708,8 +829,8 @@
         <div class="philosophy-visual fade-up">
           <figure class="philosophy-photo">
             <picture>
-              <source srcset="../clara-philosophy.webp" type="image/webp">
-              <img src="../clara-philosophy.jpg" alt="Una persona sosteniendo una taza de cerámica junto a una ventana, mirando hacia afuera con calma y presencia" width="1920" height="1280" loading="lazy">
+              <source srcset="../clara-philosophy-960.webp 960w, ../clara-philosophy.webp 1920w" sizes="(max-width: 900px) calc(100vw - 2.8rem), 540px" type="image/webp">
+              <img src="../clara-philosophy.jpg" alt="Una persona sosteniendo una taza de cerámica junto a una ventana, mirando hacia afuera con calma y presencia" width="1920" height="1280" loading="lazy" decoding="async">
             </picture>
           </figure>
           <p class="philosophy-pull">
@@ -729,8 +850,8 @@
         <div class="about-photo-wrap fade-up">
           <div class="about-photo">
             <picture>
-              <source srcset="../clara-founder-portrait.webp" type="image/webp">
-              <img src="../clara-founder-portrait.jpg" alt="Clara, fundadora de Low Tide, sentada y mirando directamente a cámara con una expresión cálida y serena" width="1376" height="1824" fetchpriority="high">
+              <source srcset="../clara-founder-portrait-720.webp 720w, ../clara-founder-portrait.webp 1376w" sizes="(max-width: 680px) 300px, (max-width: 1000px) 360px, 420px" type="image/webp">
+              <img src="../clara-founder-portrait.jpg" alt="Clara, fundadora de Low Tide, sentada y mirando directamente a cámara con una expresión cálida y serena" width="1376" height="1824" loading="lazy" decoding="async">
             </picture>
           </div>
           <div class="about-name-block">
@@ -864,7 +985,7 @@
   </section>
 
   <!-- Wave -->
-  <div class="wave-divider" style="background:#F4EDE4;">
+  <div class="wave-divider" style="background:#FDFAF7;">
     <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="height:60px;">
       <path d="M0,20 C360,55 720,0 1080,30 C1260,45 1380,15 1440,20 L1440,60 L0,60 Z" fill="#2A3A3B"/>
     </svg>
@@ -988,6 +1109,8 @@
     </div>
   </section>
 
+  </main>
+
   <!-- FOOTER -->
   <footer>
     <div class="footer-inner">
@@ -1011,30 +1134,60 @@
   </footer>
 
   <script>
-    function toggleMenu() {
-      const menu = document.getElementById('mobileMenu');
-      const burger = document.querySelector('.nav-burger');
-      const navHeight = document.querySelector('nav').offsetHeight;
-      menu.style.top = navHeight + 'px';
-      menu.classList.toggle('open');
-      burger.classList.toggle('open');
-    }
+    (function () {
+      var root = document.documentElement;
+      var menu = document.getElementById('mobileMenu');
+      var burger = document.querySelector('.nav-burger');
+      var nav = document.querySelector('nav');
+      var labels = { open: burger.getAttribute('data-label-open'), close: burger.getAttribute('data-label-close') };
 
-    function closeMenu() {
-      document.getElementById('mobileMenu').classList.remove('open');
-      document.querySelector('.nav-burger').classList.remove('open');
-    }
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry, i) => {
-        if (entry.isIntersecting) {
-          setTimeout(() => entry.target.classList.add('visible'), i * 80);
-          observer.unobserve(entry.target);
+      function setMenu(open, restoreFocus) {
+        menu.style.top = nav.offsetHeight + 'px';
+        menu.classList.toggle('open', open);
+        burger.classList.toggle('open', open);
+        burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        burger.setAttribute('aria-label', open ? labels.close : labels.open);
+        if (open) {
+          var first = menu.querySelector('a');
+          if (first) first.focus();
+        } else if (restoreFocus) {
+          burger.focus();
         }
-      });
-    }, { threshold: 0.1 });
+      }
 
-    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+      burger.addEventListener('click', function () {
+        setMenu(burger.getAttribute('aria-expanded') !== 'true', false);
+      });
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () { setMenu(false, false); });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && menu.classList.contains('open')) setMenu(false, true);
+      });
+      document.addEventListener('click', function (e) {
+        if (menu.classList.contains('open') && !menu.contains(e.target) && !burger.contains(e.target)) setMenu(false, false);
+      });
+      window.addEventListener('resize', function () {
+        if (menu.classList.contains('open') && getComputedStyle(burger).display === 'none') setMenu(false, false);
+      });
+
+      // Scroll reveal: skipped entirely for reduced motion or older browsers
+      var items = document.querySelectorAll('.fade-up');
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce || !('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('visible'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry, i) {
+          if (entry.isIntersecting) {
+            setTimeout(function () { entry.target.classList.add('visible'); }, i * 80);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      items.forEach(function (el) { observer.observe(el); });
+    })();
   </script>
 
 </body>
