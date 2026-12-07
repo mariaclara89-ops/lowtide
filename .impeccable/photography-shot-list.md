@@ -4,6 +4,8 @@ Brief: "The Receding Tide, expressed through the visual language of an independe
 Original photography only. No stock, no AI-generated images, no generic wellness tropes (lotus poses,
 stacked stones, candles, perfect sunsets). Keep the existing founder photos until the replacements exist.
 
+Update 2026-12-07: the owner approved an AI-generated shoreline image as the permanent homepage hero, so shot 01 is no longer required for the hero. It stays useful for social posts and future pages. Everything else on this list remains original photography.
+
 ## Global direction
 
 - **Light:** early morning or late afternoon, soft, low-angle. Overcast is welcome. Avoid harsh midday light.

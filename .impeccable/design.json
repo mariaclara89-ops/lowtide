@@ -325,13 +325,13 @@
   ],
   "narrative": {
     "northStar": "The Receding Tide",
-    "overview": "Low Tide should feel like the shoreline at low water: space is revealed, not added. What matters becomes visible because everything else has pulled back. Phase 3 expresses this through the visual language of an independent coastal journal: a ruled masthead with a dateline, numbered sections, large literary headlines, asymmetric columns, thin rules instead of boxes, and generous empty space. Texture comes from real photography, from the type itself and from one drawn tidal-contour line, never from ornament.\n\nThe identity is binding: Cormorant Garamond with DM Sans, the sand / sea-teal / terracotta palette, first-person editorial copy, authentic founder and coastal photography, and English–Spanish parity. Within that identity the system favours restraint: few colours per screen, one action colour, one motif, no animation beyond quiet colour transitions.\n\nConfirmed visual rejections: generic stock wellness imagery, artificial or AI-generated visuals, video, unnecessary animation, aggressive conversion devices, decorative circles, wave dividers and card grids.",
+    "overview": "Low Tide should feel like the shoreline at low water: space is revealed, not added. What matters becomes visible because everything else has pulled back. Phase 3 expresses this through the visual language of an independent coastal journal: a ruled masthead with a dateline, numbered sections, large literary headlines, asymmetric columns, thin rules instead of boxes, and generous empty space. Texture comes from real photography, from the type itself and from one drawn tidal-contour line, never from ornament.\n\nThe identity is binding: Cormorant Garamond with DM Sans, the sand / sea-teal / terracotta palette, first-person editorial copy, authentic founder and coastal photography, and English–Spanish parity. Within that identity the system favours restraint: few colours per screen, one action colour, one motif, no animation beyond quiet colour transitions.\n\nConfirmed visual rejections: generic stock wellness imagery, artificial or AI-generated visuals (with one owner-approved exception, the hero image), video, unnecessary animation, aggressive conversion devices, decorative circles, wave dividers and card grids.",
     "keyCharacteristics": [
       "Journal masthead: dateline over a ruled wordmark bar; sections open with Roman numerals (\"I. The philosophy\").",
       "Large regular-weight Cormorant headlines with a single italic phrase in seafoam ink; DM Sans 400 underneath.",
       "Asymmetric 12-column layouts: text and image in tension, rarely centred.",
       "Thin 1px rules and tonal bands (paper, sand, mist, one deep band) instead of cards and shadows.",
-      "One drawn motif, the tidal contour, used once per view.",
+      "One drawn motif, the tidal contour, used once per view (now only on the session timeline).",
       "Terracotta reserved for the single action: \"Join the waitlist\" / \"Sumate a la lista de espera\"."
     ],
     "rules": [
@@ -381,7 +381,7 @@
       "**Do** keep English and Spanish identical in structure, generated from the same markup and sharing `assets/site.css` and `assets/site.js`."
     ],
     "donts": [
-      "**Don't** use stock wellness imagery, artificial or AI-generated visuals, video, or grey placeholders in production.",
+      "**Don't** use stock wellness imagery, artificial or AI-generated visuals, video, or grey placeholders in production. The single exception is the owner-approved hero image; any other AI-generated image needs the owner's explicit approval.",
       "**Don't** set text in seafoam line, mist or translucent sand below 80% alpha.",
       "**Don't** bring back wave dividers, decorative circles, card grids, pill buttons or spaced-capital button labels.",
       "**Don't** animate content in (no fade-ups or scroll reveals); motion is limited to short colour transitions and respects `prefers-reduced-motion`.",

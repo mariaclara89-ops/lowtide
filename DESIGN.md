@@ -111,14 +111,14 @@ Low Tide should feel like the shoreline at low water: space is revealed, not add
 
 The identity is binding: Cormorant Garamond with DM Sans, the sand / sea-teal / terracotta palette, first-person editorial copy, authentic founder and coastal photography, and English–Spanish parity. Within that identity the system favours restraint: few colours per screen, one action colour, one motif, no animation beyond quiet colour transitions.
 
-Confirmed visual rejections: generic stock wellness imagery, artificial or AI-generated visuals, video, unnecessary animation, aggressive conversion devices, decorative circles, wave dividers and card grids.
+Confirmed visual rejections: generic stock wellness imagery, artificial or AI-generated visuals (with one owner-approved exception, the hero image), video, unnecessary animation, aggressive conversion devices, decorative circles, wave dividers and card grids.
 
 **Key Characteristics:**
 - Journal masthead: dateline over a ruled wordmark bar; sections open with Roman numerals ("I. The philosophy").
 - Large regular-weight Cormorant headlines with a single italic phrase in seafoam ink; DM Sans 400 underneath.
 - Asymmetric 12-column layouts: text and image in tension, rarely centred.
 - Thin 1px rules and tonal bands (paper, sand, mist, one deep band) instead of cards and shadows.
-- One drawn motif, the tidal contour, used once per view.
+- One drawn motif, the tidal contour, used once per view (now only on the session timeline).
 - Terracotta reserved for the single action: "Join the waitlist" / "Sumate a la lista de espera".
 
 ## Colors
@@ -131,7 +131,7 @@ A sun-bleached coastal palette used sparingly: warm paper and sand grounds, one 
 
 ### Secondary
 - **Seafoam Ink** (seafoam-ink, #3B6055): the cool voice for text. Section numerals, labels, the italic phrase in headlines, the dateline, the timeline line. Passes AA on paper, sand and mist.
-- **Seafoam Line** (seafoam-line, #8FB3A5): drawn lines only (the hero contour motif). Never text.
+- **Seafoam Line** (seafoam-line, #8FB3A5): drawn lines only (contour motifs). Never text.
 - **Morning Mist** (mist, #DCE6E2): the waitlist band ground, used once per page.
 
 ### Neutral
@@ -178,7 +178,7 @@ A sun-bleached coastal palette used sparingly: warm paper and sand grounds, one 
 A single scrolling page: masthead, hero, then full-bleed bands (paper hero, sand Philosophy, paper Session with its deep promises band, sand About, paper Resonates, mist Join, deep footer). Content sits in an 80rem container with fluid gutters (1.25–4rem) on a 12-column grid with 2rem column gaps.
 
 - **Rhythm:** bands use clamp(4.5rem, 9vw, 7.5rem) vertical padding.
-- **Hero:** 7 columns of text against a 5-column 4:5 panel (the contour motif until shot 01 exists), aligned to the bottom.
+- **Hero:** 7 columns of text against a 5-column 4:5 panel holding the hero image, aligned to the bottom. At 900px and below the panel becomes 16:9 and uses a dedicated wide crop. The hero image is AI-generated and approved by the owner on 2026-12-07 as the permanent hero: never caption it as a real place, and never present it as Clara, a participant or a session. It loads eagerly with high fetch priority, in WebP at 640/960/1360w (4:5) and 800/1200/1598w (16:9), with a JPEG fallback and descriptive EN/ES alt text.
 - **Philosophy:** heading and photo in columns 1–5, text in 7–12, offset downward.
 - **Session:** heading 1–7, intro 9–12; three stations on one drawn line; promises band split 5 / 6.
 - **About:** portrait and credentials 1–4, story 6–12 in three beats with label subheads.
@@ -200,7 +200,7 @@ Flat by default. Depth comes from tonal bands and from paper resting on a tinted
 Printed and quiet. Buttons have 2px corners; panels, photos and bands are square. Lines are 1px: deep for the masthead top rule and pull-quote rules, tide rule elsewhere, translucent sand on the deep band.
 
 ### Signature motif: the tidal contour
-Uneven, near-parallel stroked curves, like water marks left on sand. Used once per view: the hero panel (seafoam line on sand) and the session timeline (one seafoam-ink line linking the stations). Static, `aria-hidden`, drawn with `vector-effect: non-scaling-stroke`. To be redrawn from the owner's own sand-ripple photograph (shot 02) when it exists.
+Uneven, near-parallel stroked curves, like water marks left on sand. Used once per view: the session timeline (one seafoam-ink line linking the stations). The hero panel carried it until the hero image replaced it. Static, `aria-hidden`, drawn with `vector-effect: non-scaling-stroke`. To be redrawn from the owner's own sand-ripple photograph (shot 02) when it exists.
 
 ## Components
 
@@ -233,7 +233,7 @@ The existing Tally forms (EN lb4y2k, ES 7RPVXL) embedded inline with a transpare
 - **Do** keep English and Spanish identical in structure, generated from the same markup and sharing `assets/site.css` and `assets/site.js`.
 
 ### Don't:
-- **Don't** use stock wellness imagery, artificial or AI-generated visuals, video, or grey placeholders in production.
+- **Don't** use stock wellness imagery, artificial or AI-generated visuals, video, or grey placeholders in production. The single exception is the owner-approved hero image; any other AI-generated image needs the owner's explicit approval.
 - **Don't** set text in seafoam line, mist or translucent sand below 80% alpha.
 - **Don't** bring back wave dividers, decorative circles, card grids, pill buttons or spaced-capital button labels.
 - **Don't** animate content in (no fade-ups or scroll reveals); motion is limited to short colour transitions and respects `prefers-reduced-motion`.

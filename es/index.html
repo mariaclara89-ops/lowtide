@@ -68,7 +68,11 @@
         </div>
         <p class="launch">Tu primera sesión es gratuita. Empezamos online en febrero de 2027.</p>
       </div>
-      <div class="hero-art"><svg aria-hidden="true" focusable="false" viewBox="0 0 400 500" preserveAspectRatio="none"><g fill="none" stroke="#8FB3A5" stroke-width="1.1" vector-effect="non-scaling-stroke"><path d="M0 150 C80 132 150 172 230 150 S350 130 400 142"/><path d="M0 176 C80 158 150 198 230 176 S350 156 400 168"/><path d="M0 202 C80 184 150 224 230 202 S350 182 400 194"/><path d="M0 228 C80 210 150 250 230 228 S350 208 400 220"/><path d="M0 254 C80 236 150 276 230 254 S350 234 400 246"/><path d="M0 280 C80 262 150 302 230 280 S350 260 400 272"/><path d="M0 306 C80 288 150 328 230 306 S350 286 400 298"/><path d="M0 332 C80 314 150 354 230 332 S350 312 400 324"/><path d="M0 358 C80 340 150 380 230 358 S350 338 400 350"/><path d="M0 384 C80 366 150 406 230 384 S350 364 400 376"/><path d="M0 410 C80 392 150 432 230 410 S350 390 400 402"/><path d="M0 436 C80 418 150 458 230 436 S350 416 400 428"/><path d="M0 462 C80 444 150 484 230 462 S350 442 400 454"/><path d="M0 488 C80 470 150 510 230 488 S350 468 400 480"/></g></svg></div>
+      <picture class="hero-art">
+        <source media="(max-width: 900px)" type="image/webp" srcset="../assets/hero-wide-800.webp 800w, ../assets/hero-wide-1200.webp 1200w, ../assets/hero-wide-1598.webp 1598w" sizes="calc(100vw - 2.5rem)" width="1598" height="899" />
+        <source type="image/webp" srcset="../assets/hero-portrait-640.webp 640w, ../assets/hero-portrait-960.webp 960w, ../assets/hero-portrait-1360.webp 1360w" sizes="(max-width: 1100px) 40vw, 32rem" width="1360" height="1700" />
+        <img src="../assets/hero-portrait-960.jpg" alt="Una persona vestida de lino camina descalza por una playa amplia y vacía con la marea baja, entre charcos que dejó el mar al retirarse." width="960" height="1200" fetchpriority="high" decoding="async" />
+      </picture>
     </section>
 
     <section class="band band--sand" id="philosophy" aria-labelledby="philosophy-title">

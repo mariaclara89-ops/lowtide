@@ -54,6 +54,7 @@ A wellbeing practice that deliberately refuses the self-optimisation frame: "Res
 - **Typography:** Cormorant Garamond (display and editorial) and DM Sans (body and interface) are the established families. Weights, sizes and hierarchy may be refined.
 - **Colour:** keep the existing palette (sand, stone, deep teal, seafoam, mist, sky, terracotta, warm white). Contrast and how the colours are distributed may be improved.
 - **Imagery:** founder photography stays authentic and personal, but the site is not limited to founder portraits. Original coastal, lifestyle, movement and everyday-ritual photography may also be used. No generic stock wellness imagery, no artificial-looking visuals, no video.
+- **Hero image exception (approved by the owner on 2026-12-07):** the homepage hero uses one AI-generated shoreline image, permanently. It must never be captioned or described as a real place, and must never be presented as Clara, a participant or a Low Tide session. All other imagery stays original photography, and no further AI-generated images are introduced without the owner's explicit approval.
 - **Restraint:** no unnecessary animations and no aggressive conversion tactics (no urgency, countdowns, pop-up pressure or scarcity language). The voice is "No pressure. No urgency. Just an open door whenever you're ready."
 - **Voice:** warm, quiet, first-person, short lines with generous pauses, inclusive and international. Never clinical, never hype, never prescriptive.
 - **Name and tagline:** "Low Tide" and "Presence without pressure".
@@ -70,7 +71,7 @@ A wellbeing practice that deliberately refuses the self-optimisation frame: "Res
 
 1. **Presence over performance.** Nothing on the site should ask the visitor to achieve, keep up or prove anything, and that includes how they are asked to sign up.
 2. **An open door, never a push.** Make joining easy to find and easy to do, and keep it free of pressure. Trust is earned through honesty and calm.
-3. **Real over generic.** Clara's own voice and story, and real, original photography, carry the brand. Leave a gap empty rather than fill it with stock imagery or invented proof.
+3. **Real over generic.** Clara's own voice and story, and real, original photography, carry the brand. Leave a gap empty rather than fill it with stock imagery or invented proof. (The one exception is the owner-approved hero image; see Imagery.)
 4. **Space is the message.** Pacing, rhythm and breathing room in the experience should match the practice itself: unhurried and grounding.
 5. **For everyone, in either language.** Inclusive, international, accessible, and equal in English and Spanish.
 6. **Rooted, not local.** Portugal and its coast are the brand's home and texture, while the offer itself is online-first and international.
