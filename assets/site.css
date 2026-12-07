@@ -86,8 +86,8 @@ a { color: inherit; }
 .hero-text .lead { max-width: 32rem; color: var(--deep-soft); }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.75rem; }
 .launch { max-width: 32rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .9375rem; color: var(--deep-soft); }
-.hero-art { grid-column: 8 / span 5; background: var(--sand); aspect-ratio: 4 / 5; position: relative; overflow: hidden; }
-.hero-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-art { grid-column: 8 / span 5; background: var(--sand); aspect-ratio: 4 / 5; overflow: hidden; display: block; }
+.hero-art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
 
 /* Bands */
 .band { padding-block: clamp(4.5rem, 9vw, 7.5rem); }
@@ -168,7 +168,7 @@ a { color: inherit; }
   .hero-text, .hero-art, .philo-head, .philo-body, .session-head > div, .session-head > p,
   .promises .pull, .promises ul, .about-media, .about-body, .resonates .h2, .resonates ol,
   .join-text, .waitlist-form { grid-column: 1 / -1; }
-  .hero-art { aspect-ratio: 16 / 9; margin-left: calc(var(--gutter) * 2); }
+  .hero-art { aspect-ratio: 16 / 9; }
   .philo-body { padding-top: 0; margin-top: 2rem; }
   .stations { grid-template-columns: 1fr; gap: 2.25rem; padding-top: 2.5rem; }
   .about-media { max-width: 24rem; }
