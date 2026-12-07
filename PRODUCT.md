@@ -8,15 +8,23 @@ web
 
 ## Users
 
-Adults around the world, mostly online, who speak English or Spanish. They lead busy lives and are tired of a wellness culture that keeps asking them to optimise, improve and do more. Many have tried apps, routines or classes that felt like one more thing to get right. They come to Low Tide looking for permission to slow down: small, guided moments of stillness where nobody expects them to perform, speak, share or keep up. No prior experience with breathwork, meditation or yoga is assumed.
+**Primary audience:** busy professionals and high achievers, internationally, who speak English or Spanish. They are used to performing, and they increasingly bring that same pressure into their wellbeing: apps, streaks, routines and classes that turn rest into one more thing to get right. They want a healthier, non-performative relationship with wellbeing: guided moments of stillness where nobody expects them to perform, speak, share or keep up. No prior experience with breathwork, meditation or yoga is assumed.
+
+**Secondary audience:** companies and teams, via corporate wellbeing workshops (see Product Purpose).
 
 On the website, the visitor's job is to work out whether this feels right for them ("is this for someone like me?") and, if it does, to join the waitlist without feeling pushed.
 
 ## Product Purpose
 
-Low Tide offers gentle group sessions and workshops in breathwork, meditation and gentle movement, led by founder Clara. It exists as "a softer response to a world that constantly asks us to do more, improve more, become more": a space to pause, breathe and reconnect without pressure, performance or the feeling that you should be doing more.
+Low Tide is an international, online-first wellbeing brand rooted in Portugal. It offers gentle live sessions in breathwork, meditation and gentle movement, led by founder Clara. It exists as "a softer response to a world that constantly asks us to do more, improve more, become more": a space to pause, breathe and reconnect without pressure, performance or the feeling that you should be doing more.
 
-**Current stage: pre-launch.** No sessions can be booked yet. The website's success measure right now is waitlist sign-ups through the Tally form ("Keep me posted"). Schedules, pricing, session formats beyond the typical session, and booking or payment are **not decided yet**. Future work must not present any of them as fact.
+**Business model and roadmap:**
+- **Launch: February 2027**, starting with a complimentary introductory online session.
+- **Core long-term model:** a recurring membership community with weekly live online sessions.
+- **Strategic pillar:** corporate wellbeing workshops.
+- **Future offerings:** occasional in-person gatherings in Portugal, and on-demand audio practices.
+
+**Current stage: pre-launch.** No sessions can be booked yet. The website's primary conversion goal is **waitlist acquisition** through the Tally form ("Keep me posted"). Membership pricing, the session schedule, the corporate workshop offer and booking/payment are **not decided yet**. Future work must not present any of them as fact.
 
 ## Positioning
 
@@ -25,10 +33,10 @@ A wellbeing practice that deliberately refuses the self-optimisation frame: "Res
 ## Operating Context
 
 - **Signature session (60 minutes):** 20 min gentle movement, 20 min breathwork, 20 min meditation. Framed as Arrive / Breathe / Rest / Come as you are.
-- **Format:** group sessions and workshops, mostly online, with some in person depending on the session.
+- **Format:** live group sessions online (weekly, once the membership launches); corporate workshops; occasional in-person gatherings in Portugal later.
 - **Session promises already on the site:** cameras on or off, entirely your choice; no pressure to speak or share; gentle guidance, always at your own pace; no experience needed.
 - **Where visitors arrive from:** probably Instagram (@clara.milanesiyoga, linked in the footer) and word of mouth; not confirmed beyond the link.
-- **Languages:** English (`/index.html`) and Spanish (`/es/index.html`), with matching content.
+- **Languages:** English (`/index.html`) and Spanish (`/es/index.html`) are the primary languages, with matching content. A Portuguese version is not a priority for 2027.
 
 ## Capabilities and Constraints
 
@@ -37,15 +45,15 @@ A wellbeing practice that deliberately refuses the self-optimisation frame: "Res
 - **Bilingual parity:** every change ships in both English and Spanish.
 - **Copy:** the name "Low Tide", the tagline "Presence without pressure" / "Presencia sin exigencia", and Clara's first-person copy stay as written. Edits need the owner's approval.
 - **Approval gate:** any significant change to brand identity, business positioning, copy or technical architecture needs the owner's approval before it is implemented.
-- **Open to improvement:** layout, composition, spacing, visual hierarchy, graphic elements and interaction design.
-- **Undecided:** schedule, pricing, booking and payment flow, workshop formats, the in-person locations, and whether a Portuguese version will be added.
+- **Open to improvement:** the established brand identity is preserved, but the current visual execution is not immutable. Typography weights, layout, spacing, composition, colour distribution, visual hierarchy, original graphic motifs and interaction design can be challenged and refined.
+- **Undecided:** the exact launch date within February 2027, membership pricing and structure, the weekly schedule, booking and payment flow, the corporate workshop offer, and in-person gathering locations and dates.
 
 ## Brand Commitments
 
 - **Character:** independent editorial meets Portuguese coastal living.
 - **Typography:** Cormorant Garamond (display and editorial) and DM Sans (body and interface) are the established families. Weights, sizes and hierarchy may be refined.
 - **Colour:** keep the existing palette (sand, stone, deep teal, seafoam, mist, sky, terracotta, warm white). Contrast and how the colours are distributed may be improved.
-- **Imagery:** authentic founder photography and personal storytelling only. No generic wellness stock imagery and no video.
+- **Imagery:** founder photography stays authentic and personal, but the site is not limited to founder portraits. Original coastal, lifestyle, movement and everyday-ritual photography may also be used. No generic stock wellness imagery, no artificial-looking visuals, no video.
 - **Restraint:** no unnecessary animations and no aggressive conversion tactics (no urgency, countdowns, pop-up pressure or scarcity language). The voice is "No pressure. No urgency. Just an open door whenever you're ready."
 - **Voice:** warm, quiet, first-person, short lines with generous pauses, inclusive and international. Never clinical, never hype, never prescriptive.
 - **Name and tagline:** "Low Tide" and "Presence without pressure".
@@ -55,15 +63,17 @@ A wellbeing practice that deliberately refuses the self-optimisation frame: "Res
 - **Founder photography:** `clara-founder-portrait.jpg` / `.webp`, `clara-philosophy.jpg` / `.webp`, `clara.jpg`.
 - **Founder story and credentials:** Certified Yoga Teacher (200h), YogaHub, Dublin; Certified Breathwork & Meditation Teacher (100h), Just Breathe, London.
 - **Instagram:** @clara.milanesiyoga.
-- **Absent, and must not be invented:** testimonials, participant numbers, reviews, press, partner logos, session dates, prices, locations and outcome claims (health or therapeutic benefits).
+- **Not yet in the repo:** original coastal, lifestyle, movement or ritual photography (allowed, but must be real and original when added).
+- **Absent, and must not be invented:** testimonials, participant numbers, reviews, press, client or partner logos (including corporate clients), session dates, prices, locations and outcome claims (health or therapeutic benefits).
 
 ## Product Principles
 
 1. **Presence over performance.** Nothing on the site should ask the visitor to achieve, keep up or prove anything, and that includes how they are asked to sign up.
 2. **An open door, never a push.** Make joining easy to find and easy to do, and keep it free of pressure. Trust is earned through honesty and calm.
-3. **Real over generic.** Clara's own voice, photos and story carry the brand. Leave a gap empty rather than fill it with stock imagery or invented proof.
+3. **Real over generic.** Clara's own voice and story, and real, original photography, carry the brand. Leave a gap empty rather than fill it with stock imagery or invented proof.
 4. **Space is the message.** Pacing, rhythm and breathing room in the experience should match the practice itself: unhurried and grounding.
 5. **For everyone, in either language.** Inclusive, international, accessible, and equal in English and Spanish.
+6. **Rooted, not local.** Portugal and its coast are the brand's home and texture, while the offer itself is online-first and international.
 
 ## Accessibility & Inclusion
 
