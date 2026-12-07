@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T17:06:47+00:00",
+  "title": "Design System: Low Tide",
+  "extensions": {
+    "colorMeta": {
+      "sand": {
+        "role": "neutral",
+        "displayName": "Dry Sand",
+        "canonical": "#F4EDE4",
+        "oklch": "oklch(94.9% 0.014 74.4)",
+        "tonalRamp": [
+          "#0D0B09",
+          "#272521",
+          "#45413C",
+          "#65605A",
+          "#878179",
+          "#AAA49D",
+          "#CDC8C2",
+          "#F2EEE9"
+        ]
+      },
+      "sand-dark": {
+        "role": "neutral",
+        "displayName": "Wet Sand",
+        "canonical": "#E8DDD0",
+        "oklch": "oklch(90.3% 0.021 72.1)",
+        "tonalRamp": [
+          "#0D0B08",
+          "#29241F",
+          "#474139",
+          "#686056",
+          "#8A8175",
+          "#ACA399",
+          "#CFC8BF",
+          "#F3EDE6"
+        ]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Driftstone",
+        "canonical": "#D9CFC4",
+        "oklch": "oklch(86.0% 0.019 70.2)",
+        "tonalRamp": [
+          "#0D0B08",
+          "#282420",
+          "#47413A",
+          "#676057",
+          "#8A8177",
+          "#ACA49B",
+          "#CFC8C0",
+          "#F3EDE7"
+        ]
+      },
+      "warm-white": {
+        "role": "neutral",
+        "displayName": "Shell White",
+        "canonical": "#FDFAF7",
+        "oklch": "oklch(98.7% 0.005 67.8)",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#262524",
+          "#434240",
+          "#63615F",
+          "#84827F",
+          "#A7A4A2",
+          "#CBC9C7",
+          "#F0EEEC"
+        ]
+      },
+      "deep": {
+        "role": "neutral",
+        "displayName": "Deep Sea Teal",
+        "canonical": "#2A3A3B",
+        "oklch": "oklch(33.5% 0.021 201.0)",
+        "tonalRamp": [
+          "#080C0C",
+          "#1F2727",
+          "#394545",
+          "#566565",
+          "#758687",
+          "#99A9AA",
+          "#BFCCCD",
+          "#E6F1F1"
+        ]
+      },
+      "deep-soft": {
+        "role": "neutral",
+        "displayName": "Shallow Sea Teal",
+        "canonical": "#3D5254",
+        "oklch": "oklch(42.2% 0.026 203.5)",
+        "tonalRamp": [
+          "#070C0D",
+          "#1D2728",
+          "#374546",
+          "#536567",
+          "#718789",
+          "#96A9AB",
+          "#BCCDCE",
+          "#E4F1F3"
+        ]
+      },
+      "seafoam": {
+        "role": "secondary",
+        "displayName": "Seafoam",
+        "canonical": "#7FA69A",
+        "oklch": "oklch(69.3% 0.046 174.1)",
+        "tonalRamp": [
+          "#040E0B",
+          "#172924",
+          "#2F4841",
+          "#49695F",
+          "#668C80",
+          "#8CAEA3",
+          "#B4D0C7",
+          "#DEF4ED"
+        ]
+      },
+      "mist": {
+        "role": "secondary",
+        "displayName": "Morning Mist",
+        "canonical": "#B9D4CE",
+        "oklch": "oklch(84.8% 0.030 180.7)",
+        "tonalRamp": [
+          "#060D0B",
+          "#1C2825",
+          "#364642",
+          "#516662",
+          "#6F8883",
+          "#94ABA6",
+          "#BBCECA",
+          "#E3F2EF"
+        ]
+      },
+      "sky": {
+        "role": "secondary",
+        "displayName": "Atlantic Sky",
+        "canonical": "#9BB5C0",
+        "oklch": "oklch(75.7% 0.033 225.3)",
+        "tonalRamp": [
+          "#060C0F",
+          "#1B272C",
+          "#35454C",
+          "#50656E",
+          "#6E8791",
+          "#93A9B2",
+          "#BACDD5",
+          "#E3F1F8"
+        ]
+      },
+      "terra": {
+        "role": "primary",
+        "displayName": "Sun-Warmed Terracotta",
+        "canonical": "#C4785A",
+        "oklch": "oklch(64.8% 0.105 42.1)",
+        "tonalRamp": [
+          "#180501",
+          "#3C1A0C",
+          "#63331F",
+          "#8C4E36",
+          "#B66C4F",
+          "#D59278",
+          "#F4BAA4",
+          "#FFE3D1"
+        ]
+      },
+      "terra-soft": {
+        "role": "primary",
+        "displayName": "Faded Terracotta",
+        "canonical": "#D4967A",
+        "oklch": "oklch(72.7% 0.085 45.2)",
+        "tonalRamp": [
+          "#160702",
+          "#381D10",
+          "#5D3725",
+          "#84533D",
+          "#AD7257",
+          "#CC977F",
+          "#EBBEA9",
+          "#FFE6D6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero wordmark only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings; emphasised phrase in italic seafoam."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles and the founder's name."
+      },
+      "pull-quote": {
+        "displayName": "Pull Quote",
+        "purpose": "Verse-like pull quotes, stanzas and closing lines."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy in narrow columns."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase tracked section labels, eyebrow and footer links."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Uppercase tracked button text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "resting-print",
+        "value": "0 18px 48px -18px rgba(42,58,59,0.18)",
+        "purpose": "Direction (not yet implemented): soft, wide, teal-tinted lift for photographs and key surfaces, like a print resting on sand."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-calm",
+        "value": "0.2s ease",
+        "purpose": "Colour and background transitions on links and buttons."
+      },
+      {
+        "name": "lift",
+        "value": "transform 0.2s; translateY(-2px)",
+        "purpose": "Button hover lift."
+      },
+      {
+        "name": "fade-up",
+        "value": "opacity/transform 0.75s ease, translateY(24px), 80ms stagger",
+        "purpose": "Scroll reveal on most blocks. No reduced-motion fallback today."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "small-phone",
+        "value": "380px"
+      },
+      {
+        "name": "mobile",
+        "value": "680px"
+      },
+      {
+        "name": "tablet-portrait",
+        "value": "900px"
+      },
+      {
+        "name": "tablet-landscape",
+        "value": "1000px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single terracotta action, 'Join Low Tide'. The focus ring is a recommended addition; the live site has none.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Join Low Tide</a>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap');.ds-btn-primary{display:inline-block;padding:0.9rem 2.2rem;border-radius:2rem;font-family:'DM Sans',system-ui,sans-serif;font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;transition:background 0.2s,color 0.2s,transform 0.2s;cursor:pointer;background:#C4785A;color:#FDFAF7;border:none;}.ds-btn-primary:hover{background:#D4967A;transform:translateY(-2px);}.ds-btn-primary:focus-visible{outline:2px solid #2A3A3B;outline-offset:3px;}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet outline companion action ('Learn More').",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Learn More</a>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap');.ds-btn-secondary{display:inline-block;padding:0.9rem 2.2rem;border-radius:2rem;font-family:'DM Sans',system-ui,sans-serif;font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;transition:background 0.2s,color 0.2s,transform 0.2s;cursor:pointer;background:transparent;color:#7FA69A;border:1px solid #7FA69A;}.ds-btn-secondary:hover{background:#7FA69A;color:#FDFAF7;transform:translateY(-2px);}.ds-btn-secondary:focus-visible{outline:2px solid #2A3A3B;outline-offset:3px;}"
+    },
+    {
+      "name": "Light Button",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Shell-white pill on the water gradient that opens the Tally waitlist.",
+      "html": "<div class=\"ds-water\"><button class=\"ds-btn-light\">Keep me posted</button></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap');.ds-water{background:linear-gradient(150deg,#B9D4CE 0%,#9BB5C0 50%,#7FA69A 100%);padding:2rem;text-align:center;border-radius:1rem;}.ds-btn-light{display:inline-block;padding:0.9rem 2.2rem;border-radius:2rem;font-family:'DM Sans',system-ui,sans-serif;font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;transition:background 0.2s,color 0.2s,transform 0.2s;cursor:pointer;background:#FDFAF7;color:#2A3A3B;border:none;padding:0.9rem 2rem;}.ds-btn-light:hover{transform:translateY(-2px);opacity:0.9;}.ds-btn-light:focus-visible{outline:2px solid #2A3A3B;outline-offset:3px;}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Frosted sand bar: serif wordmark, tracked uppercase links, EN/ES toggle and a terracotta pill CTA.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-logo\" href=\"#\">Low Tide</a><ul class=\"ds-nav-links\"><li><a href=\"#\">Philosophy</a></li><li><a href=\"#\">About</a></li><li><a href=\"#\">Sessions</a></li></ul><div class=\"ds-nav-right\"><span class=\"ds-lang\"><a class=\"is-active\" href=\"#\">EN</a> / <a href=\"#\">ES</a></span><a class=\"ds-nav-cta\" href=\"#\">Join Low Tide</a></div></nav>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap');.ds-nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.2rem 2rem;background:rgba(244,237,228,0.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(127,166,154,0.15);font-family:'DM Sans',system-ui,sans-serif;}.ds-nav-logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.35rem;letter-spacing:0.04em;color:#2A3A3B;text-decoration:none;}.ds-nav-links{display:flex;gap:2rem;list-style:none;margin:0;padding:0;}.ds-nav-links a{font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;color:#3D5254;text-decoration:none;transition:color 0.2s;}.ds-nav-links a:hover{color:#C4785A;}.ds-nav-right{display:flex;align-items:center;gap:1rem;}.ds-lang{font-size:0.7rem;letter-spacing:0.12em;color:rgba(42,58,59,0.4);}.ds-lang a{color:inherit;text-decoration:none;}.ds-lang a.is-active{color:#2A3A3B;}.ds-nav-cta{font-size:0.76rem;letter-spacing:0.1em;text-transform:uppercase;color:#FDFAF7;background:#C4785A;padding:0.6rem 1.4rem;border-radius:2rem;text-decoration:none;}.ds-nav a:focus-visible{outline:2px solid #2A3A3B;outline-offset:3px;}"
+    },
+    {
+      "name": "Session Card",
+      "kind": "card",
+      "refersTo": "card-session",
+      "description": "Practice card with a 2px water-gradient rule; serif title over light body.",
+      "html": "<div class=\"ds-card-session\"><h3>Breathwork</h3><p>Gentle guided breath practices designed to create space within the body and mind.</p></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap');.ds-card-session{position:relative;overflow:hidden;background:#FDFAF7;border-radius:1.2rem;padding:2.8rem 2.2rem;max-width:340px;}.ds-card-session::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#7FA69A,#9BB5C0);}.ds-card-session h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:400;color:#2A3A3B;margin:0 0 1rem;}.ds-card-session p{font-family:'DM Sans',system-ui,sans-serif;font-size:0.92rem;font-weight:300;line-height:1.8;color:#3D5254;margin:0;}"
+    },
+    {
+      "name": "Resonates Card",
+      "kind": "card",
+      "refersTo": "card-resonates",
+      "description": "Two-line serif statement, second line italic.",
+      "html": "<div class=\"ds-card-resonates\"><p>Less pressure<em>More presence</em></p></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap');.ds-card-resonates{background:#FDFAF7;border-radius:1rem;padding:2.4rem 1.8rem;text-align:center;max-width:240px;}.ds-card-resonates p{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.25rem;font-weight:300;line-height:1.4;color:#2A3A3B;margin:0;}.ds-card-resonates em{display:block;font-style:italic;color:#7FA69A;}"
+    },
+    {
+      "name": "Experience Card",
+      "kind": "card",
+      "refersTo": "card-experience",
+      "description": "Translucent seafoam tile on the deep band: italic mist title and a small caption.",
+      "html": "<div class=\"ds-deep\"><div class=\"ds-card-exp\"><div class=\"t\">Breathe</div><div class=\"s\">Breathwork</div></div></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap');.ds-deep{background:#2A3A3B;padding:2rem;border-radius:1rem;}.ds-card-exp{background:rgba(127,166,154,0.1);border:1px solid rgba(127,166,154,0.18);border-radius:1rem;padding:2rem 2.2rem;}.ds-card-exp .t{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:300;font-style:italic;color:#B9D4CE;margin-bottom:0.3rem;}.ds-card-exp .s{font-family:'DM Sans',system-ui,sans-serif;font-size:0.78rem;letter-spacing:0.08em;font-weight:300;color:rgba(244,237,228,0.4);}"
+    },
+    {
+      "name": "Pull Quote",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Italic serif verse with a 2px terracotta rule.",
+      "html": "<blockquote class=\"ds-pull\">A quieter approach.<br>A space to pause, breathe, and reconnect without pressure.</blockquote>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap');.ds-pull{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.25rem;font-style:italic;font-weight:300;line-height:1.5;color:#2A3A3B;margin:0;padding-left:1.6rem;border-left:2px solid #C4785A;max-width:480px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Receding Tide",
+    "overview": "Low Tide's visual system should feel like the shoreline at low water: space is revealed, not added. What matters becomes visible because everything else has pulled back. The page breathes in long, slow bands of colour (sand, warm white, a deep sea-teal) and moves at the pace of an exhale: generous section padding, short lines of text with deliberate pauses, and a light serif voice that never raises itself. Texture comes from real photography and from the type itself, not from ornament.\n\nThe incumbent execution is a single-page, centred, soft-coastal layout: a pale gradient hero with blurred colour circles, wave-shaped SVG dividers between bands, rounded cards, pill buttons and fade-up scroll reveals. The identity underneath it (Cormorant Garamond with DM Sans, the sand / teal / terracotta palette, first-person editorial copy and founder photography) is binding. The execution is not: the owner has opened layout, composition, spacing, colour distribution, hierarchy and graphic motifs to refinement, under the \"independent editorial meets Portuguese coastal living\" character.\n\nConfirmed visual rejections: generic stock wellness imagery, artificial-looking visuals, video, unnecessary animation and aggressive conversion devices.",
+    "keyCharacteristics": [
+      "Light-weight serif display (Cormorant Garamond 300) over a light-weight sans body (DM Sans 300).",
+      "Warm sand and warm-white grounds, a deep teal-navy band for contrast, terracotta as the single warm accent.",
+      "Long vertical rhythm: 7rem section padding, centred narrow text columns, plenty of empty space.",
+      "Soft geometry: pill buttons, rounded photos and cards, wave dividers.",
+      "Authentic founder photography as the only imagery today."
+    ],
+    "rules": [
+      {
+        "name": "The One Warm Voice Rule",
+        "body": "Terracotta is the only warm accent and the only action colour. Every other colour is a ground or a water tone. A second accent dilutes the signal of where to act.",
+        "section": "colors"
+      },
+      {
+        "name": "The Legibility Before Atmosphere Rule",
+        "body": "Seafoam, sky, mist, terra-soft and translucent white are atmosphere colours. On light grounds they may colour shapes, rules and large display type, never body text, labels or button text. Measured today: seafoam on sand is 2.3:1, terracotta on warm-white 3.3:1, white text on the join gradient 1.4–2.6:1. Any text in these pairings must be darkened or re-grounded to reach WCAG 2.2 AA (4.5:1 for text, 3:1 for large text and UI boundaries). Translucent text (`rgba` alpha below about 0.7) on dark grounds is held to the same test.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Hand Rule",
+        "body": "Display and headline type stay at weight 300–400. Heavier serif weights break the exhale.",
+        "section": "typography"
+      },
+      {
+        "name": "The Verse Line Rule",
+        "body": "Emotional copy is set as short broken lines (stanzas, pull quotes), never justified paragraphs. The line break is part of the voice.",
+        "section": "typography"
+      },
+      {
+        "name": "The Small-Caps Floor Rule",
+        "body": "Uppercase tracked labels currently go as small as 0.65rem (about 10.4px) at weight 300–400. Labels that carry meaning must not go below 0.75rem (12px) and must pass contrast at that size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Resting Print Rule",
+        "body": "If an element is lifted, it should look like paper resting on sand: one soft, wide, tinted shadow and no stacked layers. If you can see where the shadow ends, it is too strong.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep Cormorant Garamond for display, headline, title and pull-quote roles, and DM Sans for body, labels and controls.",
+      "**Do** use terracotta as the only action colour, and keep one primary action per view (\"Join Low Tide\" / \"Keep me posted\").",
+      "**Do** set emotional copy as short broken lines, and keep body copy in narrow columns at line-height of about 1.9.",
+      "**Do** ground every text colour pairing at WCAG 2.2 AA or better, and give every interactive element a visible `:focus-visible` state.",
+      "**Do** use real, original photography (founder, coast, movement, everyday ritual), and let it carry the texture.",
+      "**Do** respect `prefers-reduced-motion`, and keep any motion slow, short and optional.",
+      "**Do** keep English and Spanish visually identical in structure."
+    ],
+    "donts": [
+      "**Don't** use stock wellness imagery, artificial-looking or AI-generated visuals, or video.",
+      "**Don't** set body text, labels or button text in seafoam, sky, mist or translucent white on light or gradient grounds.",
+      "**Don't** use heavy serif weights, hard or dark drop shadows, or stacked shadows.",
+      "**Don't** add urgency devices: countdowns, scarcity badges, auto-opening pop-ups or exit-intent modals.",
+      "**Don't** add hover lift to elements that aren't interactive.",
+      "**Don't** introduce a second warm accent, or let terracotta become a background wash."
+    ]
+  }
+}
