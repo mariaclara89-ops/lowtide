@@ -448,22 +448,6 @@
     .join .section-label { color: rgba(255,255,255,0.65); }
     .join .section-body { color: rgba(255,255,255,0.8); }
 
-    .btn-white {
-      display: inline-block;
-      padding: 0.9rem 2rem;
-      background: var(--white);
-      color: var(--deep);
-      border-radius: 2rem;
-      font-size: 0.8rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      border: none;
-      cursor: pointer;
-      font-family: 'DM Sans', sans-serif;
-      transition: transform 0.2s, opacity 0.2s;
-    }
-
-    .btn-white:hover { transform: translateY(-2px); opacity: 0.9; }
 
     .join-note { margin-top: 1.4rem; font-size: 0.78rem; color: rgba(255,255,255,0.5); letter-spacing: 0.04em; }
 
@@ -646,7 +630,7 @@
 
     @media (prefers-reduced-motion: reduce) {
       .js .fade-up, .js .fade-up.visible { opacity: 1; transform: none; transition: none; }
-      .btn-primary:hover, .btn-secondary:hover, .btn-white:hover,
+      .btn-primary:hover, .btn-secondary:hover,
       .nav-cta:hover, .session-card:hover { transform: none; }
     }
 
@@ -683,8 +667,6 @@
     .join { background: linear-gradient(150deg, var(--mist) 0%, var(--sky) 100%); }
     .join .section-heading { color: var(--deep); }
     .join .section-label, .join .section-body, .join-note { color: var(--deep); }
-    .btn-white { background: var(--terra-deep); color: var(--white); }
-    .btn-white:hover { background: var(--terra-ink); opacity: 1; }
 
     /* Touch targets */
     .lang-toggle a, .lang-toggle .active { display: inline-flex; align-items: center; justify-content: center; min-width: 2rem; min-height: 2.75rem; }
@@ -698,17 +680,29 @@
 
     /* Header: never wrap the wordmark or nav labels; collapse to the menu on tablets */
     .nav-logo, .nav-links a, .nav-cta { white-space: nowrap; }
-    .nav-cta .cta-short { display: none; }
-    @media (max-width: 1024px) {
+    .nav-cta .cta-short, .btn-primary .cta-short { display: none; }
+    @media (max-width: 1200px) {
       .nav-links { display: none; }
       .nav-burger { display: flex; }
     }
     @media (max-width: 480px) {
-      .nav-cta .cta-long { display: none; }
-      .nav-cta .cta-short { display: inline; }
+      .nav-cta .cta-long, .btn-primary .cta-long { display: none; }
+      .nav-cta .cta-short, .btn-primary .cta-short { display: inline; }
       .lang-toggle { margin-right: 0; gap: 0.1rem; }
       .nav-right { gap: 0.6rem; }
     }
+
+    /* ── PHASE 2: launch line, inline waitlist form ── */
+    .launch-note { margin-top: 1.6rem; font-size: 0.85rem; letter-spacing: 0.02em; color: var(--deep-soft); }
+    .join .launch-note { color: var(--deep); margin-top: 1.2rem; }
+    .waitlist-form { max-width: 30rem; margin: 2.4rem auto 0; padding: 1.6rem 1.6rem 0.6rem; background: var(--white); border-radius: 6px; text-align: left; scroll-margin-top: 6.5rem; }
+    @media (max-width: 480px) { .waitlist-form { padding: 1.2rem 1rem 0.4rem; } }
+    .waitlist-form iframe { display: block; width: 100%; min-height: 15rem; border: 0; background: transparent; }
+    .form-fallback { margin-top: 0.4rem; font-size: 0.8rem; color: var(--deep); }
+    .form-fallback a { color: var(--deep); text-decoration: underline; text-underline-offset: 0.2em; display: inline-flex; align-items: center; min-height: 2.75rem; }
+    .team-line { margin-top: 1.8rem; font-size: 0.85rem; color: var(--deep); }
+    .team-line a { color: var(--deep); text-decoration: underline; text-underline-offset: 0.2em; }
+    .section-heading, .hero-title { text-wrap: balance; }
   </style>
 </head>
 <body>
@@ -729,7 +723,7 @@
         <span aria-hidden="true">/</span>
         <span class="active" aria-current="true">ES</span>
       </div>
-      <a href="#join" class="nav-cta"><span class="cta-long">Sumate a Low Tide</span><span class="cta-short">Sumate</span></a>
+      <a href="#waitlist" class="nav-cta"><span class="cta-long">Sumate a la lista de espera</span><span class="cta-short">Sumate</span></a>
       <button class="nav-burger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="mobileMenu" data-label-open="Menú" data-label-close="Cerrar menú">
         <span></span><span></span><span></span>
       </button>
@@ -742,7 +736,7 @@
     <a href="#about">Sobre mí</a>
     <a href="#sessions">Sesiones</a>
     <a href="#experience">La experiencia Low Tide</a>
-    <a href="#join" class="mobile-menu-cta">Sumate a Low Tide</a>
+    <a href="#waitlist" class="mobile-menu-cta">Sumate a la lista de espera</a>
   </div>
 
   <main id="main">
@@ -753,7 +747,7 @@
     <div class="hero-bg-circle hero-bg-circle--2"></div>
     <div class="hero-bg-circle hero-bg-circle--3"></div>
 
-    <p class="hero-eyebrow fade-up">Breathwork · Meditación · Movimiento Suave</p>
+    <p class="hero-eyebrow fade-up">Breathwork · Meditación · Movimiento suave</p>
 
     <h1 class="fade-up">
       Low<br /><em>Tide</em>
@@ -763,13 +757,15 @@
 
     <p class="hero-desc fade-up">
       Sesiones grupales y talleres para bajar el ritmo,
-      reconectar con vos y volver a vos misma/o, a tu propio ritmo.
+      reconectar y volver a vos, a tu propio ritmo.
     </p>
 
     <div class="hero-actions fade-up">
-      <a href="#join" class="btn-primary">Sumate a Low Tide</a>
-      <a href="#sessions" class="btn-secondary">Conocé más</a>
+      <a href="#waitlist" class="btn-primary"><span class="cta-long">Sumate a la lista de espera</span><span class="cta-short">Sumate a la lista</span></a>
+      <a href="#philosophy" class="btn-secondary">Conocé más</a>
     </div>
+
+    <p class="launch-note fade-up">Abrimos en febrero de 2027, con una primera sesión introductoria online y gratuita.</p>
   </section>
 
   <!-- Wave -->
@@ -785,7 +781,7 @@
       <div class="philosophy-inner">
 
         <div class="philosophy-text fade-up">
-          <p class="section-label">La Filosofía</p>
+          <p class="section-label">La filosofía</p>
           <h2 class="section-heading">Cuando la marea baja, <em>aparece el espacio</em></h2>
 
           <p class="section-body">
@@ -830,7 +826,7 @@
           <figure class="philosophy-photo">
             <picture>
               <source srcset="../clara-philosophy-960.webp 960w, ../clara-philosophy.webp 1920w" sizes="(max-width: 900px) calc(100vw - 2.8rem), 540px" type="image/webp">
-              <img src="../clara-philosophy.jpg" alt="Una persona sosteniendo una taza de cerámica junto a una ventana, mirando hacia afuera con calma y presencia" width="1920" height="1280" loading="lazy" decoding="async">
+              <img src="../clara-philosophy.jpg" alt="Clara sosteniendo una taza de cerámica junto a una ventana, mirando hacia afuera con calma y presencia" width="1920" height="1280" loading="lazy" decoding="async">
             </picture>
           </figure>
           <p class="philosophy-pull">
@@ -882,7 +878,9 @@
 
           <p class="about-body">
             Al mismo tiempo, empecé a notar cada vez más la presión que nos rodea.
-            La presión de optimizar, mejorar, hacer más y ser más.
+            La presión de optimizar, mejorar, hacer más y ser más. Muchas veces parece que siempre hay
+        otro hábito que incorporar, otra meta que alcanzar, otra forma en la que deberíamos estar
+        cuidándonos mejor.
           </p>
 
           <p class="about-body">
@@ -902,14 +900,14 @@
 
           <p class="about-body">
             Sin el océano, tuve que encontrar otra forma de volver a esa misma sensación de espacio
-            y reinicio. Fue entonces cuando el Breathwork y la meditación se volvieron una parte
+            y reinicio. Fue entonces cuando el breathwork y la meditación se volvieron una parte
             real de mi vida — no como una tendencia de bienestar, sino como un verdadero punto
             de apoyo. Me ayudaron a bajar el ritmo, estar más presente y atravesar la incertidumbre
             con un poco más de calma y un poco menos de urgencia.
           </p>
 
           <p class="about-body">
-            Hoy combino Breathwork, meditación y movimiento suave para ayudar a las personas
+            Hoy combino breathwork, meditación y movimiento suave para ayudar a las personas
             a crear pequeños momentos de calma dentro de vidas ocupadas.
           </p>
 
@@ -921,13 +919,13 @@
           </p>
 
           <p class="about-credentials">
-            Profesora de Yoga certificada (200h) — YogaHub, Dublín<br />
-            Profesora de Breathwork y Meditación certificada (100h) — Just Breathe, Londres
+            Profesora certificada de yoga (200 h) — YogaHub, Dublín<br />
+            Profesora certificada de breathwork y meditación (100 h) — Just Breathe, Londres
           </p>
 
           <p class="about-closing">
             Si algo de todo esto te resulta familiar, estás en el lugar indicado.<br />
-            Bienvenida/o a Low Tide.
+            Te doy la bienvenida a Low Tide.
           </p>
         </div>
 
@@ -968,12 +966,12 @@
           <p>
             Meditación suave, basada en la conciencia y enfocada en la presencia
             más que en la perfección. No se trata de vaciar la mente, sino de aprender
-            a estar con una misma/o de manera más gentil.
+            a estar con vos de manera más gentil.
           </p>
         </div>
 
         <div class="session-card fade-up">
-          <h3>Movimiento Suave</h3>
+          <h3>Movimiento suave</h3>
           <p>
             Movimiento lento e intuitivo inspirado en el yoga y la conciencia corporal.
             Una invitación a reconectar con tu cuerpo desde la suavidad, la presencia
@@ -997,13 +995,13 @@
       <div class="experience-inner">
 
         <div class="fade-up">
-          <p class="section-label">Dentro de Low Tide</p>
+          <p class="section-label">La experiencia Low Tide</p>
           <h2 class="section-heading" style="color:var(--sand);">Una sesión que <em style="color:var(--mist);">se siente como un suspiro de alivio</em></h2>
           <p class="section-body">
             Sesiones diseñadas para ayudarte a bajar el ritmo, aflojar y reconectar con vos.
           </p>
           <p class="section-body" style="margin-top:1rem;">
-            Cada sesión combina movimiento suave, Breathwork y meditación de una manera
+            Cada sesión combina movimiento suave, breathwork y meditación de una manera
             accesible, simple y sin apuro.
           </p>
 
@@ -1017,7 +1015,7 @@
             <li>Cámara prendida o apagada: vos elegís</li>
             <li>Sin presión para hablar o compartir</li>
             <li>Guía suave, siempre a tu propio ritmo</li>
-            <li>Online o presencial, según la sesión</li>
+            <li>Online, con encuentros presenciales ocasionales en Portugal más adelante</li>
           </ul>
         </div>
 
@@ -1031,7 +1029,7 @@
             <div class="experience-card-sub">Breathwork</div>
           </div>
           <div class="experience-card">
-            <div class="experience-card-title">Quietud</div>
+            <div class="experience-card-title">Descansar</div>
             <div class="experience-card-sub">Meditación</div>
           </div>
           <div class="experience-card">
@@ -1039,7 +1037,7 @@
             <div class="experience-card-sub">No necesitás experiencia previa</div>
           </div>
           <p class="experience-session-note">
-            Una sesión típica: 20 min movimiento suave &nbsp;·&nbsp; 20 min Breathwork &nbsp;·&nbsp; 20 min meditación
+            Una sesión típica: 20 min movimiento suave &nbsp;·&nbsp; 20 min breathwork &nbsp;·&nbsp; 20 min meditación
           </p>
         </div>
 
@@ -1059,7 +1057,7 @@
     <div class="container">
       <div class="resonates-header fade-up">
         <p class="section-label">Si esto resuena con vos</p>
-        <h2 class="section-heading">Estás cansada/o de una cultura de bienestar que <em>siempre te pide más</em></h2>
+        <h2 class="section-heading">Te cansa un bienestar que <em>siempre te pide más</em></h2>
       </div>
 
       <div class="resonates-grid">
@@ -1095,17 +1093,17 @@
       <p class="section-body">
         Enterate antes que nadie de nuevas sesiones, talleres y próximas propuestas.
       </p>
+      <p class="launch-note">Low Tide abre en febrero de 2027 con una primera sesión introductoria online y gratuita.</p>
       <p class="section-body" style="margin-top:1rem;">
         Sin presión.<br />Sin apuro.<br />Solo una puerta abierta cuando lo necesites.
       </p>
 
-      <div style="margin-top:2.8rem; text-align:center;">
-        <button data-tally-open="7RPVXL" data-tally-overlay="1" data-tally-emoji-text="🌊" data-tally-emoji-animation="wave" class="btn-white">Quiero enterarme</button>
+      <div class="waitlist-form" id="waitlist">
+        <iframe data-tally-src="https://tally.so/embed/7RPVXL?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="260" title="Sumate a la lista de espera de Low Tide"></iframe>
+        <p class="form-fallback">¿No carga el formulario? <a href="https://tally.so/r/7RPVXL" target="_blank" rel="noopener">Abrilo en una pestaña nueva</a></p>
       </div>
 
-      <p class="join-note" style="margin-top:1.4rem;">Nunca compartiremos tus datos. Podés darte de baja cuando quieras.</p>
-
-      <script async src="https://tally.so/widgets/embed.js"></script>
+      <p class="join-note">Nunca compartiremos tus datos. Podés darte de baja cuando quieras.</p>
     </div>
   </section>
 
@@ -1121,7 +1119,7 @@
         <li><a href="#about">Sobre mí</a></li>
         <li><a href="#sessions">Sesiones</a></li>
         <li><a href="#experience">La experiencia Low Tide</a></li>
-        <li><a href="#join">Sumate</a></li>
+        <li><a href="#waitlist">Sumate</a></li>
         <li>
           <a href="https://www.instagram.com/clara.milanesiyoga/" target="_blank" rel="noopener" class="footer-insta">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
@@ -1190,5 +1188,6 @@
     })();
   </script>
 
+  <script src="https://tally.so/widgets/embed.js" async onload="window.Tally &amp;&amp; Tally.loadEmbeds()" onerror="document.querySelectorAll('iframe[data-tally-src]').forEach(function(f){f.src=f.dataset.tallySrc})"></script>
 </body>
 </html>
