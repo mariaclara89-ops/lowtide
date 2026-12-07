@@ -224,44 +224,45 @@
     .philosophy-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; }
     .philosophy-text .section-body + .section-body { margin-top: 1.4rem; }
 
-    .philosophy-visual { position: relative; height: 440px; }
+    .philosophy-visual { position: relative; }
 
-    .philosophy-circle { position: absolute; border-radius: 50%; }
-    .philosophy-circle--1 { width: 320px; height: 320px; background: linear-gradient(135deg, var(--mist), var(--seafoam)); opacity: 0.45; top: 30px; left: 10px; }
-    .philosophy-circle--2 { width: 190px; height: 190px; background: linear-gradient(135deg, var(--sand-dark), var(--terra-soft)); opacity: 0.38; bottom: 40px; right: 20px; }
+    .philosophy-photo {
+      margin: 0;
+      border-radius: 0.6rem;
+      overflow: hidden;
+      aspect-ratio: 3 / 2;
+    }
+
+    .philosophy-photo img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 20%;
+    }
 
     .philosophy-pull {
-      position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -50%);
-      width: 270px;
-      text-align: center;
+      margin-top: 1.2rem;
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.45rem;
+      font-size: 1.05rem;
       font-style: italic;
       font-weight: 300;
-      color: var(--deep);
-      line-height: 1.45;
-      z-index: 1;
+      color: var(--deep-soft);
+      line-height: 1.5;
     }
 
     /* ── ABOUT ── */
     .about { background: var(--sand); }
 
-    .about-inner { display: grid; grid-template-columns: 380px 1fr; gap: 6rem; align-items: start; }
+    .about-inner { display: grid; grid-template-columns: 2fr 3fr; gap: 5rem; align-items: start; }
 
     .about-photo-wrap { position: sticky; top: 7rem; }
 
     .about-photo {
       width: 100%;
       aspect-ratio: 3 / 4;
-      border-radius: 1.4rem;
+      border-radius: 0.6rem;
       overflow: hidden;
-      background: linear-gradient(160deg, var(--mist) 0%, var(--sand-dark) 60%, var(--stone) 100%);
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      position: relative;
     }
 
     .about-photo img {
@@ -546,14 +547,13 @@
       .resonates-grid { grid-template-columns: repeat(2, 1fr); }
       .about-inner { grid-template-columns: 1fr; gap: 3rem; }
       .about-photo-wrap { position: static; }
-      .about-photo { aspect-ratio: 4 / 3; max-width: 420px; }
+      .about-photo { aspect-ratio: 3 / 4; max-width: 360px; }
     }
 
     @media (max-width: 900px) {
       nav { padding: 1.2rem 2rem; }
       .nav-links { gap: 1.2rem; }
       .philosophy-inner, .experience-inner { grid-template-columns: 1fr; gap: 3rem; }
-      .philosophy-visual { height: 280px; }
       .sessions-grid { grid-template-columns: 1fr; }
     }
 
@@ -568,12 +568,8 @@
       .hero-desc { font-size: 0.95rem; }
       .hero-actions { flex-direction: column; align-items: center; }
       .btn-primary, .btn-secondary { width: 100%; max-width: 280px; text-align: center; }
-      .philosophy-visual { height: 240px; }
-      .philosophy-circle--1 { width: 220px; height: 220px; top: 20px; left: 10px; }
-      .philosophy-circle--2 { width: 130px; height: 130px; bottom: 10px; right: 10px; }
-      .philosophy-pull { font-size: 1.2rem; width: 200px; }
-      .about-photo { aspect-ratio: 1 / 1; max-width: 280px; border-radius: 50%; }
-      .about-photo img { object-position: center 15%; }
+      .about-photo { aspect-ratio: 3 / 4; max-width: 300px; border-radius: 0.6rem; }
+      .about-photo img { object-position: center top; }
       .about-photo-wrap { display: flex; flex-direction: column; align-items: center; text-align: center; }
       .about-opening { font-size: 1.8rem; }
       .sessions-header { margin-bottom: 2.5rem; }
@@ -588,7 +584,7 @@
 
     @media (max-width: 380px) {
       .resonates-grid { grid-template-columns: 1fr; }
-      .about-photo { max-width: 240px; }
+      .about-photo { max-width: 260px; }
       .hero h1 { font-size: 2.6rem; }
     }
 
@@ -710,8 +706,12 @@
         </div>
 
         <div class="philosophy-visual fade-up">
-          <div class="philosophy-circle philosophy-circle--1"></div>
-          <div class="philosophy-circle philosophy-circle--2"></div>
+          <figure class="philosophy-photo">
+            <picture>
+              <source srcset="../clara-philosophy.webp" type="image/webp">
+              <img src="../clara-philosophy.jpg" alt="Una persona sosteniendo una taza de cerámica junto a una ventana, mirando hacia afuera con calma y presencia" width="1920" height="1280" loading="lazy">
+            </picture>
+          </figure>
           <p class="philosophy-pull">
             "Cuando el agua se retira, aparece lo que antes estaba oculto."
           </p>
@@ -728,7 +728,10 @@
 
         <div class="about-photo-wrap fade-up">
           <div class="about-photo">
-            <img src="../clara.jpg" alt="Clara, fundadora de Low Tide" />
+            <picture>
+              <source srcset="../clara-founder-portrait.webp" type="image/webp">
+              <img src="../clara-founder-portrait.jpg" alt="Clara, fundadora de Low Tide, sentada y mirando directamente a cámara con una expresión cálida y serena" width="1376" height="1824" fetchpriority="high">
+            </picture>
           </div>
           <div class="about-name-block">
             <p class="about-name">Clara</p>
