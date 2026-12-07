@@ -168,7 +168,7 @@ a { color: inherit; }
   .hero-text, .hero-art, .philo-head, .philo-body, .session-head > div, .session-head > p,
   .promises .pull, .promises ul, .about-media, .about-body, .resonates .h2, .resonates ol,
   .join-text, .waitlist-form { grid-column: 1 / -1; }
-  .hero-art { aspect-ratio: 16 / 9; margin-left: calc(var(--gutter) * 2); }
+  .hero-art { aspect-ratio: 16 / 9; }
   .philo-body { padding-top: 0; margin-top: 2rem; }
   .stations { grid-template-columns: 1fr; gap: 2.25rem; padding-top: 2.5rem; }
   .about-media { max-width: 24rem; }
