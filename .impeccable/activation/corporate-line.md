@@ -1,6 +1,6 @@
 # Corporate enquiry line: ready, not published
 
-Status: **on hold** until the owner confirms that hello@low-tide.eu has been configured and tested.
+Status: **activated** on 2026-12-07 after the owner confirmed the mailbox works. Now built into the Join section (see `.team-line`).
 Do not add this to the live pages before that confirmation.
 
 The `.team-line` styles are already in both pages. To activate, paste one snippet into each page's
