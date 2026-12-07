@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T21:50:42+00:00",
+  "title": "Design System: Low Tide",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FDFAF7",
+        "oklch": "oklch(98.7% 0.005 67.8)",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#262523",
+          "#434240",
+          "#63615E",
+          "#84827F",
+          "#A7A4A2",
+          "#CBC9C7",
+          "#F0EEEC"
+        ]
+      },
+      "sand": {
+        "role": "neutral",
+        "displayName": "Dry Sand",
+        "canonical": "#F4EDE4",
+        "oklch": "oklch(94.9% 0.014 74.4)",
+        "tonalRamp": [
+          "#0D0B08",
+          "#282420",
+          "#45413C",
+          "#66605A",
+          "#878179",
+          "#AAA49D",
+          "#CDC8C2",
+          "#F2EEE8"
+        ]
+      },
+      "mist": {
+        "role": "secondary",
+        "displayName": "Morning Mist",
+        "canonical": "#DCE6E2",
+        "oklch": "oklch(91.6% 0.012 170.2)",
+        "tonalRamp": [
+          "#090C0B",
+          "#222624",
+          "#3E4441",
+          "#5C6360",
+          "#7C8581",
+          "#9FA7A4",
+          "#C4CBC8",
+          "#EAF0EE"
+        ]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Driftstone",
+        "canonical": "#E6E1D8",
+        "oklch": "oklch(91.1% 0.013 82.4)",
+        "tonalRamp": [
+          "#0C0B08",
+          "#272521",
+          "#45423C",
+          "#64615A",
+          "#86827A",
+          "#A9A49D",
+          "#CCC9C2",
+          "#F1EEE9"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Tide Rule",
+        "canonical": "#D9CFC2",
+        "oklch": "oklch(85.9% 0.021 74.6)",
+        "tonalRamp": [
+          "#0E0B07",
+          "#29241E",
+          "#474139",
+          "#686056",
+          "#8A8175",
+          "#ACA499",
+          "#CFC8BF",
+          "#F4EDE6"
+        ]
+      },
+      "deep": {
+        "role": "neutral",
+        "displayName": "Deep Sea Teal",
+        "canonical": "#2A3A3B",
+        "oklch": "oklch(33.5% 0.021 201.0)",
+        "tonalRamp": [
+          "#070C0D",
+          "#1E2728",
+          "#394545",
+          "#566565",
+          "#758687",
+          "#99A9AA",
+          "#BECCCD",
+          "#E6F1F2"
+        ]
+      },
+      "deep-soft": {
+        "role": "neutral",
+        "displayName": "Shallow Sea Teal",
+        "canonical": "#4A5C5D",
+        "oklch": "oklch(46.0% 0.022 200.6)",
+        "tonalRamp": [
+          "#060D0D",
+          "#1E2728",
+          "#384545",
+          "#556566",
+          "#748788",
+          "#98A9AA",
+          "#BECCCD",
+          "#E5F1F2"
+        ]
+      },
+      "seafoam-ink": {
+        "role": "secondary",
+        "displayName": "Seafoam Ink",
+        "canonical": "#3B6055",
+        "oklch": "oklch(45.8% 0.046 173.4)",
+        "tonalRamp": [
+          "#020E0A",
+          "#162A24",
+          "#2E4840",
+          "#49695F",
+          "#668C80",
+          "#8CAEA3",
+          "#B4D1C7",
+          "#DDF5ED"
+        ]
+      },
+      "seafoam-line": {
+        "role": "secondary",
+        "displayName": "Seafoam Line",
+        "canonical": "#8FB3A5",
+        "oklch": "oklch(73.6% 0.044 169.4)",
+        "tonalRamp": [
+          "#030E0A",
+          "#172923",
+          "#30483F",
+          "#4B695E",
+          "#698B7E",
+          "#8FADA1",
+          "#B6D0C6",
+          "#DEF5EC"
+        ]
+      },
+      "terra": {
+        "role": "primary",
+        "displayName": "Fired Terracotta",
+        "canonical": "#9E5236",
+        "oklch": "oklch(52.5% 0.109 40.6)",
+        "tonalRamp": [
+          "#1C0300",
+          "#3F1808",
+          "#65311E",
+          "#8E4D35",
+          "#B96B4E",
+          "#D89178",
+          "#F7B8A2",
+          "#FFE1CE"
+        ]
+      },
+      "terra-ink": {
+        "role": "primary",
+        "displayName": "Kiln Terracotta",
+        "canonical": "#8F4A30",
+        "oklch": "oklch(48.9% 0.101 40.9)",
+        "tonalRamp": [
+          "#1B0300",
+          "#3D190B",
+          "#633321",
+          "#8B4F38",
+          "#B56D52",
+          "#D4937B",
+          "#F4BAA5",
+          "#FFE2D0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only; Low Tide lives in the masthead."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings with one italic seafoam-ink phrase."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Journal section openers: I. The philosophy."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Italic session station titles."
+      },
+      "pull-quote": {
+        "displayName": "Pull Quote",
+        "purpose": "Ruled pull quotes, stanzas and the About injury line."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "First paragraph of a section and the hero subtitle."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy, 38rem measure."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "One uppercase seafoam-ink label per block: kicker, timings, About subheads."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Sentence-case primary button text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "resting-print",
+        "value": "0 18px 48px -18px rgba(42,58,59,0.18)",
+        "purpose": "Direction (not shipped): soft, wide, teal-tinted lift for future original photographs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-calm",
+        "value": "0.2s ease",
+        "purpose": "Colour transitions on links and buttons; disabled under prefers-reduced-motion."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "scroll-behavior: smooth",
+        "purpose": "Anchor jumps, only under prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-header",
+        "value": "480px"
+      },
+      {
+        "name": "phone",
+        "value": "600px"
+      },
+      {
+        "name": "single-column",
+        "value": "900px"
+      },
+      {
+        "name": "menu",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single terracotta action, \"Join the waitlist\".",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Join the waitlist</a>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap');.ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.85rem 1.6rem;background:#9E5236;color:#fff;text-decoration:none;border-radius:2px;font:500 1rem/1.2 'DM Sans',system-ui,sans-serif;transition:background-color .2s}.ds-btn-primary:hover{background:#8F4A30}.ds-btn-primary:focus-visible{outline:2px solid #2A3A3B;outline-offset:3px}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Secondary action, underlined, terracotta on hover.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Read the philosophy</a>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap');.ds-text-link{display:inline-flex;align-items:center;min-height:2.75rem;color:#2A3A3B;font:400 1.0625rem/1.65 'DM Sans',system-ui,sans-serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em}.ds-text-link:hover{color:#9E5236}.ds-text-link:focus-visible{outline:2px solid #2A3A3B;outline-offset:3px}"
+    },
+    {
+      "name": "Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Dateline over a ruled wordmark bar with links and the primary action.",
+      "html": "<header class=\"ds-mast\"><div class=\"ds-date\"><span>Rooted on the Portuguese coast · Online</span><span>First sessions · February 2027</span><span><b>EN</b> / <a href=\"#\">ES</a></span></div><nav class=\"ds-bar\"><a class=\"ds-logo\" href=\"#\">Low Tide</a><span class=\"ds-links\"><a href=\"#\">Philosophy</a><a href=\"#\">The session</a><a href=\"#\">About Clara</a></span><a class=\"ds-cta\" href=\"#\">Join the waitlist</a></nav></header>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap');.ds-mast{background:#FDFAF7;color:#2A3A3B;font-family:'DM Sans',system-ui,sans-serif;padding:0 2rem}.ds-date{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0 .5rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#3B6055}.ds-date a{color:#4A5C5D;text-decoration:none}.ds-bar{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;border-top:1px solid #2A3A3B;border-bottom:1px solid #D9CFC2;padding:.6rem 0}.ds-logo{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:2rem;color:#2A3A3B;text-decoration:none}.ds-links{display:flex;gap:2rem;font-size:.9375rem}.ds-links a{color:#2A3A3B;text-decoration:none}.ds-links a:hover{color:#9E5236}.ds-cta{background:#9E5236;color:#fff;text-decoration:none;padding:.85rem 1.6rem;border-radius:2px;font-weight:500}.ds-cta:hover{background:#8F4A30}.ds-mast a:focus-visible{outline:2px solid #2A3A3B;outline-offset:3px}"
+    },
+    {
+      "name": "Section Opener",
+      "kind": "custom",
+      "refersTo": "numeral",
+      "description": "Journal numeral over a headline with one italic phrase.",
+      "html": "<div class=\"ds-open\"><p class=\"ds-num\">II. The session</p><h2 class=\"ds-h2\">Sixty minutes that feel like <em>exhaling</em></h2></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap');.ds-open{font-family:'Cormorant Garamond',Georgia,serif;color:#2A3A3B}.ds-num{margin:0 0 1rem;font-size:1.375rem;color:#3B6055}.ds-h2{margin:0;font-weight:400;font-size:3.25rem;line-height:1.05}.ds-h2 em{color:#3B6055}"
+    },
+    {
+      "name": "Session Timeline",
+      "kind": "custom",
+      "refersTo": "session-timeline",
+      "description": "Three stations linked by one drawn tidal line.",
+      "html": "<div class=\"ds-tl\"><svg aria-hidden=\"true\" viewBox=\"0 0 600 40\" preserveAspectRatio=\"none\"><path d=\"M0 20 C80 4 150 36 230 20 S380 4 450 20 S560 36 600 20\" fill=\"none\" stroke=\"#3B6055\" stroke-width=\"1.5\" vector-effect=\"non-scaling-stroke\"/></svg><div class=\"ds-st\"><div><span>00′–20′ · Gentle movement</span><h3>Arrive</h3></div><div><span>20′–40′ · Breathwork</span><h3>Breathe</h3></div><div><span>40′–60′ · Meditation</span><h3>Rest</h3></div></div></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap');.ds-tl{font-family:'DM Sans',system-ui,sans-serif;color:#2A3A3B}.ds-tl svg{display:block;width:100%;height:40px}.ds-st{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding-top:1.5rem}.ds-st div{border-left:1px solid #D9CFC2;padding-left:1.25rem}.ds-st span{font-size:.8125rem;letter-spacing:.12em;text-transform:uppercase;color:#3B6055;font-weight:500}.ds-st h3{margin:.5rem 0 0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-style:italic;font-size:2.5rem}"
+    },
+    {
+      "name": "Promises Band",
+      "kind": "card",
+      "refersTo": "promises-band",
+      "description": "The one deep band: stanza plus ruled participation promises.",
+      "html": "<div class=\"ds-band\"><p class=\"ds-stanza\">Nothing to perform.<br>Nothing to keep up with.<br>Just space to arrive.</p><ul><li>Cameras on or off, entirely your choice</li><li>No pressure to speak or share</li></ul></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap');.ds-band{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;background:#2A3A3B;color:#F4EDE4;padding:3rem 3.5rem;font-family:'DM Sans',system-ui,sans-serif}.ds-stanza{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:2rem;line-height:1.3}.ds-band ul{margin:0;padding:0;list-style:none;display:grid;gap:1rem}.ds-band li{border-top:1px solid rgba(244,237,228,.35);padding-top:.75rem}"
+    },
+    {
+      "name": "Ruled List",
+      "kind": "custom",
+      "refersTo": "ruled-list",
+      "description": "Serif statements between tide rules; replaces cards.",
+      "html": "<ol class=\"ds-rl\"><li>Less pressure, more presence</li><li>A softer way to reconnect</li><li>Space to breathe without performing</li></ol>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap');.ds-rl{margin:0;padding:0;list-style:none;font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;line-height:1.3;color:#2A3A3B}.ds-rl li{border-top:1px solid #D9CFC2;padding:1.1rem 0}.ds-rl li:last-child{border-bottom:1px solid #D9CFC2}"
+    },
+    {
+      "name": "Waitlist Panel",
+      "kind": "input",
+      "refersTo": "waitlist-panel",
+      "description": "Paper panel on mist holding the inline Tally form (shown here as a static likeness).",
+      "html": "<div class=\"ds-wl\"><label>Email<input type=\"email\" placeholder=\"you@example.com\"></label><label>First name (optional)<input type=\"text\"></label><button type=\"button\">Join the waitlist</button><p>We’ll never share your details. Unsubscribe any time.</p></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap');.ds-wl{background:#FDFAF7;padding:1.75rem;display:grid;gap:1rem;max-width:26rem;font-family:'DM Sans',system-ui,sans-serif;color:#2A3A3B;box-shadow:0 0 0 2rem #DCE6E2;margin:2rem}.ds-wl label{display:grid;gap:.4rem;font-weight:500}.ds-wl input{font:inherit;font-weight:400;padding:.75rem;border:1px solid #8A9696;background:#fff;color:#2A3A3B}.ds-wl input:focus-visible{outline:2px solid #2A3A3B;outline-offset:2px}.ds-wl button{justify-self:start;font:inherit;font-weight:500;background:#9E5236;color:#fff;border:0;border-radius:2px;padding:.85rem 1.6rem;cursor:pointer}.ds-wl button:hover{background:#8F4A30}.ds-wl p{margin:0;font-size:.8125rem;color:#4A5C5D}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Receding Tide",
+    "overview": "Low Tide should feel like the shoreline at low water: space is revealed, not added. What matters becomes visible because everything else has pulled back. Phase 3 expresses this through the visual language of an independent coastal journal: a ruled masthead with a dateline, numbered sections, large literary headlines, asymmetric columns, thin rules instead of boxes, and generous empty space. Texture comes from real photography, from the type itself and from one drawn tidal-contour line, never from ornament.\n\nThe identity is binding: Cormorant Garamond with DM Sans, the sand / sea-teal / terracotta palette, first-person editorial copy, authentic founder and coastal photography, and English–Spanish parity. Within that identity the system favours restraint: few colours per screen, one action colour, one motif, no animation beyond quiet colour transitions.\n\nConfirmed visual rejections: generic stock wellness imagery, artificial or AI-generated visuals, video, unnecessary animation, aggressive conversion devices, decorative circles, wave dividers and card grids.",
+    "keyCharacteristics": [
+      "Journal masthead: dateline over a ruled wordmark bar; sections open with Roman numerals (\"I. The philosophy\").",
+      "Large regular-weight Cormorant headlines with a single italic phrase in seafoam ink; DM Sans 400 underneath.",
+      "Asymmetric 12-column layouts: text and image in tension, rarely centred.",
+      "Thin 1px rules and tonal bands (paper, sand, mist, one deep band) instead of cards and shadows.",
+      "One drawn motif, the tidal contour, used once per view.",
+      "Terracotta reserved for the single action: \"Join the waitlist\" / \"Sumate a la lista de espera\"."
+    ],
+    "rules": [
+      {
+        "name": "The One Warm Voice Rule",
+        "body": "Terracotta is the only warm colour and the only action colour. Every other colour is a ground, a rule or a water tone. A second accent dilutes the signal of where to act.",
+        "section": "colors"
+      },
+      {
+        "name": "The Legibility Before Atmosphere Rule",
+        "body": "Every text pairing meets WCAG 2.2 AA (4.5:1 for text, 3:1 for large text and UI boundaries). Light seafoam is for drawn lines; text uses seafoam ink, deep or deep-soft on light grounds, and sand (solid, or 80% alpha minimum) on the deep band. At ship, the tightest text pairing on the site is 1.22× its requirement.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Band Rule",
+        "body": "A page has at most one deep band inside the content (the session promises) plus the footer, and at most one mist band (the waitlist). Everything else alternates paper and sand.",
+        "section": "colors"
+      },
+      {
+        "name": "The Steady Hand Rule",
+        "body": "Cormorant stays at 400 (500 for the masthead wordmark). Emphasis is italic, never bold.",
+        "section": "typography"
+      },
+      {
+        "name": "The Verse Line Rule",
+        "body": "Emotional copy (stanzas, pull quotes) is set as short broken lines. The line break is part of the voice.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Label Rule",
+        "body": "At most one uppercase label per block. Section openers use numerals, not kickers.",
+        "section": "typography"
+      },
+      {
+        "name": "The Resting Print Rule",
+        "body": "If an element is lifted, it looks like paper resting on sand: one soft, wide, tinted shadow, no stacking. If you can see where the shadow ends, it is too strong.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep Cormorant Garamond for display, headline, numeral, title and pull-quote roles, and DM Sans for lead, body, labels and controls.",
+      "**Do** use terracotta only for the single primary action, and keep one primary action per view.",
+      "**Do** open sections with journal numerals and let rules, not boxes, organise content.",
+      "**Do** compose asymmetrically on the 12-column grid; centre only short, ceremonial moments.",
+      "**Do** meet WCAG 2.2 AA for every text pairing, keep touch targets at 44px, and give every interactive element a visible focus state.",
+      "**Do** use real, original photography (founder, coast, movement, ritual) and let it carry the texture.",
+      "**Do** keep English and Spanish identical in structure, generated from the same markup and sharing `assets/site.css` and `assets/site.js`."
+    ],
+    "donts": [
+      "**Don't** use stock wellness imagery, artificial or AI-generated visuals, video, or grey placeholders in production.",
+      "**Don't** set text in seafoam line, mist or translucent sand below 80% alpha.",
+      "**Don't** bring back wave dividers, decorative circles, card grids, pill buttons or spaced-capital button labels.",
+      "**Don't** animate content in (no fade-ups or scroll reveals); motion is limited to short colour transitions and respects `prefers-reduced-motion`.",
+      "**Don't** add urgency devices: countdowns, scarcity badges, auto-opening pop-ups or exit-intent modals.",
+      "**Don't** introduce a second warm accent, or use the contour motif more than once per view."
+    ]
+  }
+}
