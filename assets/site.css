@@ -139,6 +139,9 @@ a { color: inherit; }
 .join-text .h2 { font-size: clamp(2.8rem, 5.4vw, 4.5rem); line-height: 1; }
 .join-text .lead { max-width: 30rem; }
 .join-text .pull { color: var(--seafoam-ink); font-size: clamp(1.4rem, 2vw, 1.625rem); max-width: 28rem; }
+.team-line { padding-top: 1.2rem; border-top: 1px solid rgba(42, 58, 59, .25); max-width: 30rem; font-size: .9375rem; }
+.team-line a { display: inline-flex; align-items: center; min-height: 2.75rem; text-underline-offset: .25em; }
+.team-line a:hover { color: var(--terra); }
 .waitlist-form { grid-column: 8 / span 5; background: var(--paper); padding: 1.75rem 1.75rem .75rem; }
 .waitlist-form iframe { display: block; width: 100%; min-height: 15rem; border: 0; background: transparent; }
 .form-fallback, .privacy { font-size: .8125rem; color: var(--deep-soft); }
